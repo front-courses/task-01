@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Запись на экскурсию в ИКИТ СФУ">
+    <title>Экскурсия в ИКИТ СФУ</title>
+</head>
+<body>
+    <header>
+        <h1>Экскурсия в ИКИТ СФУ</h1>
+        <nav>
+            <a href="#program">Программа</a>
+            <a href="#lab">Лаборатория</a>
+            <a href="#signup">Запись</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Познакомьтесь с ИКИТ</h2>
+            <p>Экскурсия для школьников и студентов, которые хотят узнать больше об учебе, проектах и лабораториях института.</p>
+            <p><strong>Дата:</strong> 18 октября, 15:00</p>
+            <p><strong>Место встречи:</strong> холл ИКИТ СФУ</p>
+        </section>
+        <section>
+            <h2>Что покажем</h2>
+            <ul>
+                <li>Учебные аудитории и компьютерные классы</li>
+                <li>Студенческие проекты</li>
+                <li>Лабораторию разработки</li>
+            </ul>
+        </section>
+        <section id="program">
+            <h2>Программа экскурсии</h2>
+            <ol>
+                <li>Встреча участников</li>
+                <li>Рассказ об ИКИТ и направлениях подготовки</li>
+                <li>Посещение лаборатории</li>
+                <li>Ответы на вопросы</li>
+            </ol>
+        </section>
+        <article id="lab">
+            <h2>Институт космических и информационных технологий</h2>
+            <img src="https://clck.ru/3XAaEk" alt="Здание ИКИТ СФУ" width="600" height="320">
+            <p>Здесь студенты создают учебные проекты, изучают программирование и готовятся к командной работе.</p>
+        </article>
+        <aside>
+            <h2>Важно</h2>
+            <p>Студентам нужно взять с собой студенческий билет.</p>
+        </aside>
+        <section id="signup">
+            <h2>Запись на экскурсию</h2>
+            <form>
+                <p>
+                    <label for="fio">ФИО</label><br>
+                    <input type="text" id="fio" name="fio" placeholder="Иван Иванов">
+                </p>
+                <p>
+                    <label for="email">Email</label><br>
+                    <input type="email" id="email" name="email" placeholder="mail@example.com">
+                </p>
+                <p>
+                    <label for="course">Курс</label><br>
+                    <select id="course" name="course">
+                        <option value="school">Школьник</option>
+                        <option value="1">1 курс</option>
+                        <option value="2">2 курс</option>
+                        <option value="3">3 курс</option>
+                        <option value="4">4 курс</option>
+                    </select>
+                </p>
+                <p>
+                    Формат участия<br>
+                    <input type="radio" id="offline" name="format" value="offline">
+                    <label for="offline">Очно</label>
+                    <input type="radio" id="online" name="format" value="online">
+                    <label for="online">Онлайн</label>
+                </p>
+                <p>
+                    <label for="question">Вопрос организаторам</label><br>
+                    <textarea id="question" name="question" rows="4" cols="40"></textarea>
+                </p>
+                <p>
+                    <input type="checkbox" id="agree" name="agree">
+                    <label for="agree">Согласен на обработку данных для записи на экскурсию</label>
+                </p>
+
+                <button type="submit">Записаться</button>
+                <button type="reset">Очистить форму</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>Вопросы: <a href="mailto:tour@example.com">tour@example.com</a></p>
+    </footer>
+</body>
+</html>
